@@ -1,0 +1,1 @@
+# No consumer ProGuard rules are required by this plugin.
