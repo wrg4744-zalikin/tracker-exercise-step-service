@@ -1,36 +1,5 @@
-ext {
-    androidxCoreVersion = '1.15.0'
-}
-
-buildscript {
-    repositories {
-        google()
-        mavenCentral()
-    }
-    dependencies {
-        classpath 'com.android.tools.build:gradle:8.7.3'
-    }
-}
-
+ext { androidxCoreVersion = '1.15.0' }
 apply plugin: 'com.android.library'
-
-android {
-    namespace "com.trackerexercise.steps"
-    compileSdk 35
-
-    defaultConfig {
-        minSdk 23
-        targetSdk 35
-        consumerProguardFiles 'consumer-rules.pro'
-    }
-}
-
-repositories {
-    google()
-    mavenCentral()
-}
-
-dependencies {
-    implementation project(':capacitor-android')
-    implementation "androidx.core:core:$androidxCoreVersion"
-}
+android { namespace "com.trackerexercise.steps"; compileSdk 35; defaultConfig { minSdk 23; targetSdk 35; consumerProguardFiles 'consumer-rules.pro' } }
+repositories { google(); mavenCentral() }
+dependencies { implementation project(':capacitor-android'); implementation "androidx.core:core:$androidxCoreVersion" }
